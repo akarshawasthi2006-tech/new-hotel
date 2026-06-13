@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Raj Vilas Heritage Palace | Luxury Hotel in Jodhpur</title>
+    <meta name="description" content="Experience the majestic luxury, legendary hospitality, and royal heritage of Jodhpur at The Raj Vilas Palace. Book your royal stay today.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Floating Navigation Bar -->
+    <header id="main-header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <!-- Royal Crest SVG -->
+                <svg class="royal-crest" viewBox="0 0 100 100" width="40" height="40">
+                    <path d="M50,15 L62,35 L48,30 L50,15 Z" fill="var(--gold)" />
+                    <path d="M50,15 L38,35 L52,30 L50,15 Z" fill="var(--gold-light)" />
+                    <circle cx="50" cy="50" r="25" fill="none" stroke="var(--gold)" stroke-width="2" />
+                    <circle cx="50" cy="50" r="21" fill="none" stroke="var(--gold)" stroke-width="1" stroke-dasharray="2,2" />
+                    <path d="M40,50 Q50,42 60,50 Q50,58 40,50 Z" fill="var(--gold)" />
+                    <path d="M35,68 Q50,60 65,68" fill="none" stroke="var(--gold)" stroke-width="2" stroke-linecap="round" />
+                    <path d="M42,76 L50,70 L58,76 L50,82 Z" fill="var(--gold)" />
+                </svg>
+                <div class="logo-text">
+                    <span class="brand-title">THE RAJ VILAS</span>
+                    <span class="brand-subtitle">HERITAGE PALACE • JODHPUR</span>
+                </div>
+            </a>
+            
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#heritage" class="nav-link">Heritage</a></li>
+                    <li><a href="#rooms" class="nav-link">Suites</a></li>
+                    <li><a href="#dining" class="nav-link">Dining</a></li>
+                    <li><a href="#experiences" class="nav-link">Experiences</a></li>
+                    <li><a href="#booking" class="nav-link">Reservations</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#booking" class="btn btn-gold btn-header">Book Your Stay</a>
+                <button class="mobile-nav-toggle" aria-label="Toggle Navigation Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu-overlay">
+        <ul class="mobile-nav-links">
+            <li><a href="#home" class="mobile-link">Home</a></li>
+            <li><a href="#heritage" class="mobile-link">Heritage</a></li>
+            <li><a href="#rooms" class="mobile-link">Suites</a></li>
+            <li><a href="#dining" class="mobile-link">Dining</a></li>
+            <li><a href="#experiences" class="mobile-link">Experiences</a></li>
+            <li><a href="#booking" class="mobile-link">Reservations</a></li>
+            <li><a href="#contact" class="mobile-link">Contact</a></li>
+            <li><a href="#booking" class="btn btn-gold mobile-book-btn">Book Your Stay</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-bg" style="background-image: linear-gradient(to bottom, rgba(10, 24, 47, 0.4), rgba(10, 24, 47, 0.85)), url('images/hero_palace.png');"></div>
+        <div class="hero-content-wrapper container">
+            <div class="hero-content">
+                <div class="badge-gold fade-in">ESTD. 1923 | JODHPUR</div>
+                <h1 class="hero-title fade-in">Immerse Yourself in <br><span class="gold-text">Marwar Royalty</span></h1>
+                <p class="hero-subtitle fade-in">Experience the majestic luxury, legendary Rajput hospitality, and breathtaking views of the Mehrangarh Fort from the heart of the Blue City.</p>
+                <div class="hero-cta-group fade-in">
+                    <a href="#rooms" class="btn btn-gold">Explore Palace Suites</a>
+                    <a href="#heritage" class="btn btn-outline">Our History</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Booking Search Bar -->
+        <div class="quick-booking-bar container">
+            <div class="quick-booking-grid">
+                <div class="input-group">
+                    <label for="quick-checkin"><svg class="icon" viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-1.99.9-1.99 2L3 20c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z" fill="currentColor"/></svg> Check-In</label>
+                    <input type="date" id="quick-checkin">
+                </div>
+                <div class="input-group">
+                    <label for="quick-checkout"><svg class="icon" viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-1.99.9-1.99 2L3 20c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z" fill="currentColor"/></svg> Check-Out</label>
+                    <input type="date" id="quick-checkout">
+                </div>
+                <div class="input-group">
+                    <label for="quick-suite"><svg class="icon" viewBox="0 0 24 24"><path d="M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3zm12-6h-8v7H3V5H1v15h2v-3h18v3h2v-9c0-2.21-1.79-4-4-4z" fill="currentColor"/></svg> Select Suite</label>
+                    <select id="quick-suite">
+                        <option value="mewar">Mewar Heritage Room</option>
+                        <option value="garden">Heritage Garden Room</option>
+                        <option value="maharani">Maharani Suite</option>
+                        <option value="maharaja" selected>Maharaja Presidential Suite</option>
+                    </select>
+                </div>
+                <button id="quick-book-submit" class="btn btn-gold btn-full">Check Rates</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- History & Heritage Section -->
+    <section id="heritage" class="heritage-section section-padding">
+        <div class="container">
+            <div class="grid-2-col">
+                <div class="heritage-text-content">
+                    <div class="section-tag">A Regal Legacy</div>
+                    <h2 class="section-title">Built Upon Century-Old <br><span class="gold-text">Traditions & Grandeur</span></h2>
+                    <p class="description-text">Commissioned in 1923 by the Royal Family of Marwar, The Raj Vilas Heritage Palace stands as an architectural masterpiece crafted from the famous golden-yellow Jodhpur sandstone. For decades, it served as a royal retreat, hosting maharajas, queens, and global dignitaries.</p>
+                    <p class="description-text">Every arch, dome, and hand-painted fresco preserves the timeless artistry of Rajput artisans. Under the stewardship of the current generation, the palace was meticulously restored, blending modern conveniences with historical grandeur to offer you an authentic royal experience.</p>
+                    
+                    <div class="heritage-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">1923</span>
+                            <span class="stat-label">Year Commissioned</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">64</span>
+                            <span class="stat-label">Handcrafted Suites</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">12</span>
+                            <span class="stat-label">Acres of Royal Gardens</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="heritage-visual">
+                    <div class="royal-border-frame">
+                        <img src="images/hero_palace.png" alt="Heritage Palace Exterior View" class="heritage-img">
+                        <div class="frame-tag">The Sandstone Jewel of Marwar</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Suites & Accommodations Section -->
+    <section id="rooms" class="rooms-section section-padding bg-cream">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-tag">Palatial Sanctuaries</div>
+                <h2 class="section-title">Rooms & Royal Suites</h2>
+                <p class="section-subtitle">Exquisite chambers detailed with antique furnishings, hand-woven carpets, and modern luxuries designed for royal comfort.</p>
+            </div>
+
+            <!-- Suites Grid -->
+            <div class="rooms-grid">
+                
+                <!-- Room 1 -->
+                <div class="room-card" data-suite="mewar">
+                    <div class="room-img-container">
+                        <div class="room-img-placeholder" style="background-image: linear-gradient(to bottom, rgba(10,24,47,0.1), rgba(10,24,47,0.4)), url('images/hero_palace.png');"></div>
+                        <div class="room-badge">Courtyard View</div>
+                    </div>
+                    <div class="room-info">
+                        <div class="room-price">From <span class="price">₹15,000</span> <span class="unit">/ Night</span></div>
+                        <h3 class="room-title">Mewar Heritage Room</h3>
+                        <p class="room-desc">Elegantly designed with traditional Jharokhas, offering peaceful views of the central royal courtyard. Rich in Rajput decor details.</p>
+                        
+                        <div class="room-features">
+                            <span><svg class="feat-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z" fill="currentColor"/></svg> 450 sq ft</span>
+                            <span><svg class="feat-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z" fill="currentColor"/></svg> Max 2 Guests</span>
+                            <span><svg class="feat-icon" viewBox="0 0 24 24"><path d="M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3zm12-6h-8v7H3V5H1v15h2v-3h18v3h2v-9c0-2.21-1.79-4-4-4z" fill="currentColor"/></svg> King Bed</span>
+                        </div>
+
+                        <div class="room-actions">
+                            <button class="btn btn-outline btn-explore" onclick="openRoomModal('mewar')">Explore Room</button>
+                            <button class="btn btn-gold" onclick="selectAndBook('mewar')">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 2 -->
+                <div class="room-card" data-suite="garden">
+                    <div class="room-img-container">
+                        <div class="room-img-placeholder" style="background-image: linear-gradient(to bottom, rgba(10,24,47,0.1), rgba(10,24,47,0.4)), url('images/spa_wellness.png');"></div>
+                        <div class="room-badge">Private Terrace</div>
+                    </div>
+                    <div class="room-info">
+                        <div class="room-price">From <span class="price">₹22,000</span> <span class="unit">/ Night</span></div>
+                        <h3 class="room-title">Heritage Garden Room</h3>
+                        <p class="room-desc">Features a private sit-out garden where guests can enjoy morning tea amidst peacocks and lush heritage flora.</p>
+                        
+                        <div class="room-features">
+                            <span><svg class="feat-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z" fill="currentColor"/></svg> 550 sq ft</span>
+                            <span><svg class="feat-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z" fill="currentColor"/></svg> Max 3 Guests</span>
+                            <span><svg class="feat-icon" viewBox="0 0 24 24"><path d="M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3zm12-6h-8v7H3V5H1v15h2v-3h18v3h2v-9c0-2.21-1.79-4-4-4z" fill="currentColor"/></svg> Royal King Bed</span>
+                        </div>
+
+                        <div class="room-actions">
+                            <button class="btn btn-outline btn-explore" onclick="openRoomModal('garden')">Explore Room</button>
+                            <button class="btn btn-gold" onclick="selectAndBook('garden')">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 3 -->
+                <div class="room-card" data-suite="maharani">
+                    <div class="room-img-container">
+                        <div class="room-img-placeholder" style="background-image: linear-gradient(to bottom, rgba(10,24,47,0.1), rgba(10,24,47,0.4)), url('images/dining_royal.png');"></div>
+                        <div class="room-badge">Royal Balcony</div>
+                    </div>
+                    <div class="room-info">
+                        <div class="room-price">From <span class="price">₹35,000</span> <span class="unit">/ Night</span></div>
+                        <h3 class="room-title">Maharani Suite</h3>
+                        <p class="room-desc">Draped in rich Rajasthani silks. Contains an elegant dressing chamber, separate lounge area, and swing balcony overlooking the historic steps.</p>
+                        
+                        <div class="room-features">
+                            <span><svg class="feat-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z" fill="currentColor"/></svg> 800 sq ft</span>
+                            <span><svg class="feat-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z" fill="currentColor"/></svg> Max 3 Guests</span>
+                            <span><svg class="feat-icon" viewBox="0 0 24 24"><path d="M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3zm12-6h-8v7H3V5H1v15h2v-3h18v3h2v-9c0-2.21-1.79-4-4-4z" fill="currentColor"/></svg> Canopy Four-Poster Bed</span>
+                        </div>
+
+                        <div class="room-actions">
+                            <button class="btn btn-outline btn-explore" onclick="openRoomModal('maharani')">Explore Room</button>
+                            <button class="btn btn-gold" onclick="selectAndBook('maharani')">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 4 -->
+                <div class="room-card card-premium" data-suite="maharaja">
+                    <div class="room-img-container">
+                        <img src="images/maharaja_suite.png" alt="Maharaja Presidential Suite" class="room-img">
+                        <div class="room-badge badge-premium">Fort View & Private Pool</div>
+                    </div>
+                    <div class="room-info">
+                        <div class="room-price">From <span class="price">₹60,000</span> <span class="unit">/ Night</span></div>
+                        <h3 class="room-title">Maharaja Presidential Suite</h3>
+                        <p class="room-desc">The ultimate royal sanctuary. Offers full Mehrangarh Fort views, a private heated plunge pool, dining room, and 24/7 dedicated butler service.</p>
+                        
+                        <div class="room-features">
+                            <span><svg class="feat-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z" fill="currentColor"/></svg> 1,500 sq ft</span>
+                            <span><svg class="feat-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z" fill="currentColor"/></svg> Max 4 Guests</span>
+                            <span><svg class="feat-icon" viewBox="0 0 24 24"><path d="M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3zm12-6h-8v7H3V5H1v15h2v-3h18v3h2v-9c0-2.21-1.79-4-4-4z" fill="currentColor"/></svg> Handcarved Maharaja Bed</span>
+                        </div>
+
+                        <div class="room-actions">
+                            <button class="btn btn-outline btn-explore" onclick="openRoomModal('maharaja')">Explore Suite</button>
+                            <button class="btn btn-gold" onclick="selectAndBook('maharaja')">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Dining Section (Imperial Culinary Feasts) -->
+    <section id="dining" class="dining-section section-padding dark-section">
+        <div class="dining-bg" style="background-image: linear-gradient(to right, rgba(10, 24, 47, 0.95), rgba(10, 24, 47, 0.7)), url('images/dining_royal.png');"></div>
+        <div class="container dining-content-wrapper">
+            <div class="dining-text">
+                <div class="section-tag tag-gold">Imperial Gastronomy</div>
+                <h2 class="section-title">The Royal Kitchens of Marwar</h2>
+                <p class="section-subtitle">Dine like the royals did. Our chefs preserve centuries-old secret recipes handed down through generations of Rajput cooks.</p>
+
+                <!-- Dining Tabs Buttons -->
+                <div class="dining-tabs">
+                    <button class="dining-tab-btn active" onclick="switchDiningTab('mewar-durbar')">Mewar Durbar</button>
+                    <button class="dining-tab-btn" onclick="switchDiningTab('mehrang-view')">Mehrang View</button>
+                    <button class="dining-tab-btn" onclick="switchDiningTab('royal-lounge')">Royal Lounge</button>
+                </div>
+
+                <!-- Dining Tab Contents -->
+                <div class="dining-tab-contents">
+                    <!-- Tab 1 -->
+                    <div id="mewar-durbar" class="dining-tab-pane active">
+                        <p class="tab-desc">Our flagship indoor dining hall featuring intricate gold leaf paintings and sandstone arches. Specializes in traditional Royal Thali and authentic Rajasthani non-vegetarian specialties.</p>
+                        <div class="menu-list">
+                            <div class="menu-item">
+                                <div class="menu-header">
+                                    <span class="menu-name">Traditional Shahi Laal Maas</span>
+                                    <span class="menu-price">₹1,450</span>
+                                </div>
+                                <p class="menu-desc">Tender mutton slow-cooked with Mathania red chilies and royal Rajasthani spices.</p>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-header">
+                                    <span class="menu-name">Panchkuta Dal Baati Churma</span>
+                                    <span class="menu-price">₹1,150</span>
+                                </div>
+                                <p class="menu-desc">Hard wheat rolls baked over charcoal, served with thick lentil stew, royal ghee, and sweet churma.</p>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-header">
+                                    <span class="menu-name">Kesariya Saffron Kheer</span>
+                                    <span class="menu-price">₹550</span>
+                                </div>
+                                <p class="menu-desc">Slow-reduced milk pudding flavored with organic Kashmiri saffron, almonds, and gold leaf.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab 2 -->
+                    <div id="mehrang-view" class="dining-tab-pane">
+                        <p class="tab-desc">Open-air rooftop terrace restaurant overlooking the lit-up Mehrangarh Fort. Offers modern fusion Indian dishes, mocktails, and live traditional folk music.</p>
+                        <div class="menu-list">
+                            <div class="menu-item">
+                                <div class="menu-header">
+                                    <span class="menu-name">Charcoal Tandoori Jhinga</span>
+                                    <span class="menu-price">₹1,650</span>
+                                </div>
+                                <p class="menu-desc">Jumbo prawns marinated in yellow mustard and royal yogurt, grilled to perfection in clay oven.</p>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-header">
+                                    <span class="menu-name">Smoked Paneer Tikka Anardana</span>
+                                    <span class="menu-price">₹950</span>
+                                </div>
+                                <p class="menu-desc">Fresh cottage cheese logs stuffed with pomegranate relish and roasted over charcoal.</p>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-header">
+                                    <span class="menu-name">Marwar Spiced Mocktail</span>
+                                    <span class="menu-price">₹450</span>
+                                </div>
+                                <p class="menu-desc">Infusion of fresh cumin, mint, lemon juice, pink salt, and ginger fizz served in copper cups.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab 3 -->
+                    <div id="royal-lounge" class="dining-tab-pane">
+                        <p class="tab-desc">A wood-paneled heritage bar room with leather sofas, offering high tea in the afternoons and premium single malts, heritage liquors, and custom cocktails in the evening.</p>
+                        <div class="menu-list">
+                            <div class="menu-item">
+                                <div class="menu-header">
+                                    <span class="menu-name">Maharaja Signature High Tea</span>
+                                    <span class="menu-price">₹1,200</span>
+                                </div>
+                                <p class="menu-desc">Selection of organic Darjeeling teas served with silver towers of savory pastries and royal sweets.</p>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-header">
+                                    <span class="menu-name">Heritage Royal Liqueur Tasting</span>
+                                    <span class="menu-price">₹2,200</span>
+                                </div>
+                                <p class="menu-desc">Curated flight of 3 traditional spiced Rajasthani heritage liquors (Asha, Chandrahas, Kesar Kasturi).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn btn-gold" onclick="openDiningModal()">Reserve a Table</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiences Section (Spa & Wellness, Safari) -->
+    <section id="experiences" class="experiences-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-tag">Marwar Chronicles</div>
+                <h2 class="section-title">Royal Palace Experiences</h2>
+                <p class="section-subtitle">Immerse yourself in carefully curated activities designed to capture the authentic spirit and luxury of Rajasthan.</p>
+            </div>
+
+            <div class="experiences-grid">
+                <!-- Exp 1 -->
+                <div class="exp-card">
+                    <div class="exp-img-container">
+                        <img src="images/spa_wellness.png" alt="Soma Spa Bath Setup" class="exp-img">
+                        <div class="exp-overlay">
+                            <h3>Soma Ayurvedic Spa & Wellness</h3>
+                            <p>Rejuvenate your body and mind with signature massage treatments using organic Marwar oils, milk, and rose-water baths inspired by ancient scriptures.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exp 2 -->
+                <div class="exp-card">
+                    <div class="exp-img-container">
+                        <div class="exp-img-fallback" style="background-image: linear-gradient(to bottom, rgba(10,24,47,0.1), rgba(10,24,47,0.7)), url('images/hero_palace.png');">
+                            <div class="exp-fallback-text">
+                                <h3>Private Tour of Mehrangarh Fort</h3>
+                                <p>Exclusive early morning access before public hours. Accompanied by a royal family historian to tour secret weapons chambers and royal chambers.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exp 3 -->
+                <div class="exp-card">
+                    <div class="exp-img-container">
+                        <div class="exp-img-fallback" style="background-image: linear-gradient(to bottom, rgba(10,24,47,0.1), rgba(10,24,47,0.7)), url('images/dining_royal.png');">
+                            <div class="exp-fallback-text">
+                                <h3>Bespoke Thar Desert Safari</h3>
+                                <p>Travel in vintage open-top jeeps to the sands. Enjoy sunset camel rides, private candlelit dinner under the stars, and live Kalbeliya folk dances.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation / Booking Section -->
+    <section id="booking" class="booking-section section-padding bg-cream">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-tag">Book A Stay</div>
+                <h2 class="section-title">Palatial Reservations</h2>
+                <p class="section-subtitle">Secure your dates at the Raj Vilas Heritage Palace. Live price computation, seasonal discount codes, and customizable VIP experiences.</p>
+            </div>
+
+            <!-- Gmail Connection Panel (MD3 Style) -->
+            <div class="gmail-config-banner container">
+                <div class="gmail-config-card">
+                    <div class="gmail-config-header">
+                        <svg class="gmail-icon" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="currentColor"/></svg>
+                        <div>
+                            <h4>Staff Gmail Inbox Connection</h4>
+                            <p class="config-desc">Link your Gmail account to persist settings, receive booking draft summaries, and route customer enquiries directly to your inbox.</p>
+                        </div>
+                    </div>
+                    <div class="gmail-config-body">
+                        <div class="input-wrapper-pill">
+                            <input type="email" id="gmail-address-input" placeholder="enter-your-gmail@gmail.com" aria-label="Enter Gmail Address">
+                            <button class="btn btn-gold btn-pill-connect" onclick="saveGmailAddress()">Connect</button>
+                        </div>
+                        <div class="connection-status-row">
+                            <span class="status-dot disconnected" id="gmail-status-dot"></span>
+                            <span class="status-text" id="gmail-status-text">Disconnected</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="booking-container-grid">
+                <!-- Left: Booking Form -->
+                <div class="booking-form-wrapper">
+                    <form id="hotel-booking-form" onsubmit="event.preventDefault(); submitBooking();">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="check-in-date">Check-In Date *</label>
+                                <input type="date" id="check-in-date" required onchange="calculateInvoice()">
+                            </div>
+                            <div class="form-group">
+                                <label for="check-out-date">Check-Out Date *</label>
+                                <input type="date" id="check-out-date" required onchange="calculateInvoice()">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="room-select">Room / Suite Category *</label>
+                                <select id="room-select" required onchange="calculateInvoice()">
+                                    <option value="mewar" data-price="15000">Mewar Heritage Room (₹15,000 / night)</option>
+                                    <option value="garden" data-price="22000">Heritage Garden Room (₹22,000 / night)</option>
+                                    <option value="maharani" data-price="35000">Maharani Suite (₹35,000 / night)</option>
+                                    <option value="maharaja" data-price="60000" selected>Maharaja Presidential Suite (₹60,000 / night)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="guests-count">Number of Guests *</label>
+                                <select id="guests-count" required onchange="calculateInvoice()">
+                                    <option value="1">1 Guest</option>
+                                    <option value="2" selected>2 Guests</option>
+                                    <option value="3">3 Guests</option>
+                                    <option value="4">4 Guests (Suites Only)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Special Upgrades -->
+                        <div class="upgrades-group">
+                            <h4 class="group-title">Bespoke Add-on Experiences</h4>
+                            <div class="checkbox-wrapper">
+                                <input type="checkbox" id="upgrade-dinner" value="5000" onchange="calculateInvoice()">
+                                <label for="upgrade-dinner">
+                                    <span class="upgrade-name">Private Candlelight Dinner at Dunes</span>
+                                    <span class="upgrade-price">+₹5,000 / once</span>
+                                </label>
+                            </div>
+                            <div class="checkbox-wrapper">
+                                <input type="checkbox" id="upgrade-pickup" value="2500" onchange="calculateInvoice()">
+                                <label for="upgrade-pickup">
+                                    <span class="upgrade-name">Royal Rolls Royce Airport Pickup</span>
+                                    <span class="upgrade-price">+₹2,500 / trip</span>
+                                </label>
+                            </div>
+                            <div class="checkbox-wrapper">
+                                <input type="checkbox" id="upgrade-spa" value="4000" onchange="calculateInvoice()">
+                                <label for="upgrade-spa">
+                                    <span class="upgrade-name">Soma Signature Couple Spa (90 min)</span>
+                                    <span class="upgrade-price">+₹4,000 / session</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Promo Code -->
+                        <div class="form-group promo-group">
+                            <label for="promo-code">Promo Code / Royal Voucher</label>
+                            <div class="promo-input-wrapper">
+                                <input type="text" id="promo-code" placeholder="e.g. ROYAL10">
+                                <button type="button" class="btn btn-outline" onclick="applyPromo()">Apply Code</button>
+                            </div>
+                            <span id="promo-msg" class="promo-message"></span>
+                        </div>
+
+                        <!-- Guest Information -->
+                        <div class="guest-info-section">
+                            <h4 class="group-title">Primary Guest Details</h4>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="guest-name">Full Name *</label>
+                                    <input type="text" id="guest-name" placeholder="Maharaja / Mr / Ms..." required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="guest-email">Email Address *</label>
+                                    <input type="email" id="guest-email" placeholder="email@domain.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="guest-special-requests">Special Requests / Dietary Restrictions</label>
+                                <textarea id="guest-special-requests" rows="3" placeholder="Let us know if you require specific foods, baby cribs, flowers..."></textarea>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-gold btn-full btn-large">Book Your Royal Stay</button>
+                    </form>
+                </div>
+
+                <!-- Right: Invoice Panel -->
+                <div class="invoice-wrapper" id="invoice-panel">
+                    <div class="invoice-box">
+                        <div class="invoice-crest">
+                            <svg viewBox="0 0 100 100" width="35" height="35">
+                                <path d="M50,15 L62,35 L48,30 L50,15 Z" fill="var(--gold)" />
+                                <circle cx="50" cy="50" r="25" fill="none" stroke="var(--gold)" stroke-width="2" />
+                            </svg>
+                            <span class="invoice-brand">THE RAJ VILAS</span>
+                        </div>
+                        <h3 class="invoice-title">Reservation Invoice Summary</h3>
+                        <div class="invoice-line"></div>
+                        
+                        <div class="invoice-details">
+                            <div class="invoice-item">
+                                <span class="label">Suite Selected:</span>
+                                <span class="value" id="inv-room-name">Maharaja Suite</span>
+                            </div>
+                            <div class="invoice-item">
+                                <span class="label">Price per Night:</span>
+                                <span class="value" id="inv-room-price">₹60,000</span>
+                            </div>
+                            <div class="invoice-item">
+                                <span class="label">Nights Count:</span>
+                                <span class="value" id="inv-nights">1 Night</span>
+                            </div>
+                            <div class="invoice-item">
+                                <span class="label">Guests:</span>
+                                <span class="value" id="inv-guests">2 Guests</span>
+                            </div>
+                            
+                            <div class="invoice-line"></div>
+
+                            <div class="invoice-item highlight">
+                                <span class="label">Room Base Charges:</span>
+                                <span class="value" id="inv-base-total">₹60,000</span>
+                            </div>
+                            
+                            <!-- Upgrades dynamic list -->
+                            <div id="inv-upgrades-section" style="display: none;">
+                                <div class="invoice-subtitle">Experiences Upgrades:</div>
+                                <div id="inv-upgrades-list"></div>
+                            </div>
+
+                            <div class="invoice-line"></div>
+
+                            <div class="invoice-item discount" id="inv-discount-row" style="display: none;">
+                                <span class="label">Promo Discount (<span id="inv-promo-label">ROYAL10</span>):</span>
+                                <span class="value" id="inv-discount-value">-₹0</span>
+                            </div>
+
+                            <div class="invoice-item">
+                                <span class="label">Subtotal:</span>
+                                <span class="value" id="inv-subtotal">₹60,000</span>
+                            </div>
+                            <div class="invoice-item">
+                                <span class="label">Luxury Tax & GST (18%):</span>
+                                <span class="value" id="inv-tax">₹10,800</span>
+                            </div>
+
+                            <div class="invoice-line double"></div>
+
+                            <div class="invoice-total">
+                                <span class="label">Total Amount:</span>
+                                <span class="value" id="inv-grand-total">₹70,800</span>
+                            </div>
+                        </div>
+
+                        <div class="invoice-disclaimer">
+                            * Pricing is in Indian Rupees (INR). Payments will be settled at checkout. Free cancellation up to 48 hours before check-in.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guest Reviews Section -->
+    <section class="reviews-section section-padding bg-dark text-white" style="background-color: var(--navy-dark)">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-tag tag-gold">Guest Chronicles</div>
+                <h2 class="section-title text-white">Words from our Respected Guests</h2>
+            </div>
+
+            <!-- Review Carousel -->
+            <div class="reviews-carousel-wrapper">
+                <div class="review-track">
+                    
+                    <div class="review-slide active">
+                        <div class="stars">★★★★★</div>
+                        <p class="review-quote">"An absolute fairytale. The view of the Mehrangarh Fort from the Maharaja Suite's private plunge pool at sunset was breathtaking. The hospitality is unlike anything we have experienced elsewhere in India. We felt like real kings."</p>
+                        <div class="review-author">
+                            <span class="author-name">Sir Richard & Lady Evelyn</span>
+                            <span class="author-location">London, UK</span>
+                        </div>
+                    </div>
+
+                    <div class="review-slide">
+                        <div class="stars">★★★★★</div>
+                        <p class="review-quote">"The dining at Mewar Durbar is spectacular. The Laal Maas is easily the best we've ever tasted. Walking through the manicured gardens in the morning with peacocks roaming freely is magical."</p>
+                        <div class="review-author">
+                            <span class="author-name">Rohan & Aishwarya Sen</span>
+                            <span class="author-location">Mumbai, India</span>
+                        </div>
+                    </div>
+
+                    <div class="review-slide">
+                        <div class="stars">★★★★★</div>
+                        <p class="review-quote">"The attention to detail is remarkable. The restoration preserves the historic Rajput charm while providing ultra-modern comfort. The Soma Spa treatments were incredibly relaxing."</p>
+                        <div class="review-author">
+                            <span class="author-name">Clara Mendelssohn</span>
+                            <span class="author-location">Munich, Germany</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="carousel-nav">
+                    <button class="carousel-btn prev-btn" onclick="moveReview(-1)">←</button>
+                    <div class="carousel-dots">
+                        <span class="dot active" onclick="currentReview(0)"></span>
+                        <span class="dot" onclick="currentReview(1)"></span>
+                        <span class="dot" onclick="currentReview(2)"></span>
+                    </div>
+                    <button class="carousel-btn next-btn" onclick="moveReview(1)">→</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section id="contact" class="contact-section section-padding">
+        <div class="container">
+            <div class="grid-2-col">
+                <div class="contact-info">
+                    <div class="section-tag">Reach Us</div>
+                    <h2 class="section-title">The Gates of <br><span class="gold-text">The Palace Await</span></h2>
+                    <p class="description-text">Located in the royal residential enclave of Jodhpur, Rajasthan, the palace is a convenient 15-minute drive from Jodhpur Airport (JDH) and 10 minutes from Jodhpur Junction Railway Station.</p>
+                    
+                    <div class="contact-details-list">
+                        <div class="contact-detail-item">
+                            <svg class="icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="var(--gold)"/></svg>
+                            <div>
+                                <h4>Address</h4>
+                                <p>Raj Vilas Palace Road, Near Circuit House, Jodhpur 342006, Rajasthan, India</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <svg class="icon" viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.57c-2.83-1.44-5.15-3.76-6.59-6.59l1.57-1.57c.27-.27.35-.65.24-1-.36-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.72 21 20.01 21c.71 0 .99-.54.99-.99v-3.64c0-.54-.45-.99-.99-.99z" fill="var(--gold)"/></svg>
+                            <div>
+                                <h4>Reservation Line</h4>
+                                <p>+91 291 289 9000 | +91 291 289 9001</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <svg class="icon" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="var(--gold)"/></svg>
+                            <div>
+                                <h4>Email Enquiries</h4>
+                                <p>reservations@rajvilaspalace.com | heritage@rajvilaspalace.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <h3 class="form-title">Send a Royal Enquiry</h3>
+                    <form id="contact-form" onsubmit="event.preventDefault(); submitContact();">
+                        <div class="form-group">
+                            <label for="contact-name">Your Name</label>
+                            <input type="text" id="contact-name" placeholder="Name..." required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Your Email</label>
+                            <input type="email" id="contact-email" placeholder="Email..." required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-subject">Subject</label>
+                            <select id="contact-subject">
+                                <option value="stay">Luxury Hotel Stay</option>
+                                <option value="event">Royal Weddings & Events</option>
+                                <option value="dining">Private Dining & Banquets</option>
+                                <option value="other">General Enquiries</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-msg">Message</label>
+                            <textarea id="contact-msg" rows="4" placeholder="How can we assist you in organizing your visit?..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-gold btn-full btn-enquiry-gmail">Send Enquiry via Gmail</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col-about">
+                    <div class="footer-logo">
+                        <span class="brand-title">THE RAJ VILAS</span>
+                        <span class="brand-subtitle">HERITAGE PALACE • JODHPUR</span>
+                    </div>
+                    <p class="footer-about-text">A preserved jewel of Marwar, carrying a century of heritage and stories. Indulge in authentic royal architecture, culinary masterpieces, and world-class spa therapies.</p>
+                </div>
+                
+                <div class="footer-col-links">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#heritage">The Heritage</a></li>
+                        <li><a href="#rooms">Palace Suites</a></li>
+                        <li><a href="#dining">Culinary Delights</a></li>
+                        <li><a href="#experiences">Wellness & Safaris</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col-links">
+                    <h4>Legals</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cancellation Policy</a></li>
+                        <li><a href="#">COVID Travel Guidance</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to receive news of private banquets, seasonal festivals, and exclusive royal stay package releases.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing to our Royal Dispatch!'); this.reset();">
+                        <input type="email" placeholder="Enter your email..." required>
+                        <button type="submit" class="btn btn-gold">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 The Raj Vilas Heritage Palace Jodhpur. All Rights Reserved. Crafted with royal passion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Room Details Modal -->
+    <div id="room-detail-modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeRoomModal()">&times;</span>
+            <div class="modal-grid">
+                <div class="modal-slider">
+                    <img id="modal-room-img" src="" alt="Room Preview" class="modal-img">
+                </div>
+                <div class="modal-desc-col">
+                    <div class="badge-gold" id="modal-room-tag">Luxury Stay</div>
+                    <h2 class="modal-room-title" id="modal-room-title">Room Name</h2>
+                    <div class="modal-room-price" id="modal-room-price">₹15,000 / Night</div>
+                    <div class="modal-room-desc" id="modal-room-desc">Detailed room description goes here.</div>
+                    
+                    <div class="modal-amenities">
+                        <h3>Suite Luxuries</h3>
+                        <ul id="modal-room-amenities">
+                            <!-- Populated dynamically by JS -->
+                        </ul>
+                    </div>
+
+                    <button class="btn btn-gold btn-full" id="modal-book-btn">Book This Suite</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dining Reservation Modal -->
+    <div id="dining-modal" class="modal">
+        <div class="modal-content modal-content-small">
+            <span class="modal-close" onclick="closeDiningModal()">&times;</span>
+            <h3 class="form-title text-center">Reserve A Palace Table</h3>
+            <p class="text-center font-serif text-gold" style="margin-bottom: 20px;">Experience Shahi hospitality at our finest restaurants.</p>
+            <form id="dining-reserve-form" onsubmit="event.preventDefault(); submitDiningReservation();">
+                <div class="form-group">
+                    <label for="dining-date">Date *</label>
+                    <input type="date" id="dining-date" required>
+                </div>
+                <div class="form-group">
+                    <label for="dining-time">Time *</label>
+                    <select id="dining-time" required>
+                        <option value="12:30 PM">Lunch - 12:30 PM</option>
+                        <option value="01:30 PM">Lunch - 01:30 PM</option>
+                        <option value="02:30 PM">Lunch - 02:30 PM</option>
+                        <option value="07:30 PM" selected>Dinner - 07:30 PM</option>
+                        <option value="08:30 PM">Dinner - 08:30 PM</option>
+                        <option value="09:30 PM">Dinner - 09:30 PM</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="dining-guests">Guests *</label>
+                        <input type="number" id="dining-guests" min="1" max="15" value="2" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="dining-venue">Restaurant Venue *</label>
+                        <select id="dining-venue" required>
+                            <option value="Mewar Durbar">Mewar Durbar (Indoor Fine Dining)</option>
+                            <option value="Mehrang View">Mehrang View (Rooftop View)</option>
+                            <option value="Royal Lounge">The Royal Lounge (Bar & High Tea)</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="dining-name">Contact Name *</label>
+                    <input type="text" id="dining-name" placeholder="Name..." required>
+                </div>
+                <div class="form-group">
+                    <label for="dining-phone">Mobile Number *</label>
+                    <input type="tel" id="dining-phone" placeholder="Phone Number..." required>
+                </div>
+                <button type="submit" class="btn btn-gold btn-full">Confirm Reservation</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Booking Confirmation Modal -->
+    <div id="booking-confirm-modal" class="modal">
+        <div class="modal-content modal-invoice-receipt">
+            <span class="modal-close" onclick="closeBookingConfirm()">&times;</span>
+            
+            <div class="receipt-header">
+                <!-- Royal Emblem SVG -->
+                <svg viewBox="0 0 100 100" width="50" height="50" class="receipt-crest">
+                    <path d="M50,15 L62,35 L48,30 L50,15 Z" fill="var(--gold)" />
+                    <circle cx="50" cy="50" r="25" fill="none" stroke="var(--gold)" stroke-width="2" />
+                    <path d="M40,50 Q50,42 60,50 Q50,58 40,50 Z" fill="var(--gold)" />
+                </svg>
+                <h2 class="font-serif">The Raj Vilas Heritage Palace</h2>
+                <p class="receipt-subtitle">Official Reservation Voucher</p>
+                <div class="receipt-badge">Booking Confirmed</div>
+            </div>
+
+            <div class="receipt-body">
+                <div class="receipt-intro">
+                    <p>Pranam <strong id="rec-guest-name">Guest Name</strong>,</p>
+                    <p>It is our absolute honor to confirm your stay at the historic Raj Vilas Palace. We are preparing our royal staff to welcome you with the traditional Marwar vermillion tilak and fresh garland welcoming ceremonies.</p>
+                </div>
+
+                <div class="receipt-table">
+                    <div class="receipt-row">
+                        <span>Reservation ID:</span>
+                        <strong id="rec-id">RV-9283401-2026</strong>
+                    </div>
+                    <div class="receipt-row">
+                        <span>Check-In:</span>
+                        <strong id="rec-checkin">June 20, 2026</strong>
+                    </div>
+                    <div class="receipt-row">
+                        <span>Check-Out:</span>
+                        <strong id="rec-checkout">June 22, 2026</strong>
+                    </div>
+                    <div class="receipt-row">
+                        <span>Suite Category:</span>
+                        <strong id="rec-room-name">Maharaja Suite</strong>
+                    </div>
+                    <div class="receipt-row">
+                        <span>Number of Guests:</span>
+                        <strong id="rec-guests">2 Guests</strong>
+                    </div>
+                    <div class="receipt-row">
+                        <span>Total Nights:</span>
+                        <strong id="rec-nights">2 Nights</strong>
+                    </div>
+                    
+                    <div class="receipt-divider"></div>
+
+                    <div id="rec-upgrades-section">
+                        <span>Upgrades Included:</span>
+                        <ul id="rec-upgrades-list"></ul>
+                    </div>
+
+                    <div class="receipt-divider"></div>
+
+                    <div class="receipt-row total">
+                        <span>Total Est. Bill:</span>
+                        <span class="price-val" id="rec-total">₹1,41,600</span>
+                    </div>
+                </div>
+
+                <div class="receipt-notes">
+                    <h4>Important Stay Instructions:</h4>
+                    <ul>
+                        <li>Check-in time is 2:00 PM; Check-out time is 12:00 PM.</li>
+                        <li>Please present a valid passport or government ID card at the reception counter.</li>
+                        <li>For airport pick-up details, please share your flight itinerary 24 hours in advance.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="receipt-footer">
+                <button class="btn btn-gold btn-gmail-send" onclick="dispatchGmailBooking()">Send Copy to Gmail</button>
+                <button class="btn btn-outline btn-print-rec" onclick="window.print()">Print</button>
+                <button class="btn btn-outline" onclick="closeBookingConfirm()">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Success Toast Notifications -->
+    <div id="toast-notification" class="toast">
+        <div class="toast-content">
+            <span class="toast-icon">✓</span>
+            <div class="toast-details">
+                <h4 id="toast-title">Success</h4>
+                <p id="toast-message">Your message has been received.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main JavaScript Logic -->
+    <script src="index.js"></script>
+</body>
+</html>
